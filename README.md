@@ -10,20 +10,21 @@ ms.date: 2026-11-20
 
 ## Introduction
 
-Plugins built around the [System Informer](https://github.com/systeminformer/systeminformer) MCP server. The current version is a research preview.
+Plugins built around the [System Informer](https://github.com/systeminformer/systeminformer) MCP server.
 
 | Skill | Description |
 |---|---|
 | [hook-detect](plugins/si-mcp-skills/skills/hook-detect/) | Read-only scanning of Windows processes and modules for inline patches, EAT changes, and IAT redirection. |
 
-> [!CAUTION]
-> Scans require a reviewed `simcp.exe` and an explicitly authorized target (PID and exact process name); the scanner reads memory only and never modifies processes.
-
 ## Install the plugin
 
 ```powershell
 codex plugin marketplace add nblog/si-mcp-skills
+codex plugin add si-mcp-skills@si-mcp-skills
 ```
+
+> [!CAUTION]
+> Add System Informer's `amd64` folder (the one containing `simcp.exe`) to `PATH`.
 
 ## Install the standalone skill
 

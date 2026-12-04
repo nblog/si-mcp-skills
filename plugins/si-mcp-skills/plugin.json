@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "si-mcp-skills",
+  "version": "0.2.0",
+  "description": "System Informer MCP server plus the Hook Detect skill for authorized Windows module analysis.",
+  "author": {
+    "name": "nblog",
+    "url": "https://github.com/nblog"
+  },
+  "repository": "https://github.com/nblog/si-mcp-skills",
+  "keywords": ["windows", "system-informer", "hook-detection", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "System Informer MCP Skills",
+        "shortDescription": "System Informer MCP server and read-only module scans",
+        "longDescription": "Bundles the System Informer MCP server (simcp.exe resolved from PATH; System Informer must be running with Agent tools enabled) and the Hook Detect skill, which scans authorized Windows modules read-only for inline patches, export table changes, and import table redirection. The MCP server exposes System Informer's full tool catalogue; System Informer confirms mutating tools.",
+        "developerName": "nblog",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Explain what Hook Detect needs before an authorized Windows module scan."
+        ]
+      }
+    }
+  }
+}

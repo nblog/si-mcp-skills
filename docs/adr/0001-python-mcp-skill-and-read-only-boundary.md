@@ -1,6 +1,6 @@
 # ADR 0001：Python MCP Skill 平台与只读边界
 
-日期：2026-11-19。状态：已接受；Python 依赖版本策略由 [ADR 0003](0003-mcp-compatibility-pin.md) 补充。
+日期：2026-11-19。状态：已接受；Python 依赖版本策略由 [ADR 0003](0003-mcp-compatibility-pin.md) 补充；插件级 MCP 声明与启动方式由 [ADR 0004](0004-plugin-bundled-mcp-and-portable-manifest.md) 另行约束，本决策继续只约束 Skill 管线。
 
 ## 背景
 

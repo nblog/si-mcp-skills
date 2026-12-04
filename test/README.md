@@ -15,6 +15,7 @@
 | `hook-detect` | [05_table_evidence.py](hook-detect/05_table_evidence.py) | 离线验证 EAT 槽位改写、IAT 直连与转发预期地址。 |
 | `hook-detect` | [01_wxwork_export_probe.py](hook-detect/01_wxwork_export_probe.py) | 历史导出入口对照；重叠窗口会产生相邻导出归因错误，不作为 patch 发现源。 |
 | `skill-contract` | [01_cli_contract.py](skill-contract/01_cli_contract.py) | 正式 Skill 元数据、Typer 命令、显式目标、MCP 精确版本/分析库下限和 65535 硬边界。 |
+| `plugin-contract` | [01_manifest_contract.py](plugin-contract/01_manifest_contract.py) | 可移植插件清单、`mcp.json` 裸名字声明、无打包 broker、市场条目指向与 Skill 固定位置发现；不联网。 |
 
 ```powershell
 uv run --no-project --offline test/mcp-contract/01_transport_contract.py -v
@@ -23,6 +24,7 @@ uv run --no-project --offline test/inline-evidence/01_capstone_jumps.py -v
 uv run --no-project --offline test/hook-detect/02_scan_evidence.py -v
 uv run --no-project --offline test/hook-detect/05_table_evidence.py -v
 uv run --no-project --offline test/skill-contract/01_cli_contract.py -v
+uv run --no-project --offline test/plugin-contract/01_manifest_contract.py -v
 uv run --no-project --offline test/mcp-contract/replay_probe.py C:/Windows/SysWOW64/KernelBase.dll LoadLibraryW
 uv run --no-project --offline test/mcp-contract/replay_probe.py C:/Windows/System32/KernelBase.dll LoadLibraryExW
 ```

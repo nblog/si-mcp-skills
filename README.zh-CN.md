@@ -10,20 +10,21 @@ ms.date: 2026-11-20
 
 ## 介绍
 
-围绕 [System Informer](https://github.com/systeminformer/systeminformer) MCP 服务构建的插件，当前版本为研究预览版。
+围绕 [System Informer](https://github.com/systeminformer/systeminformer) MCP 服务构建的插件。
 
 | Skill | 描述 |
 |---|---|
 | [hook-detect](plugins/si-mcp-skills/skills/hook-detect/) | Windows 进程和模块的只读扫描，检查 inline patch、EAT 变化与 IAT 重定向。 |
 
-> [!CAUTION]
-> 扫描要求已审阅的 `simcp.exe` 和显式授权目标（PID 与精确进程名）；扫描器只读内存且不修改进程。
-
 ## 安装插件
 
 ```powershell
 codex plugin marketplace add nblog/si-mcp-skills
+codex plugin add si-mcp-skills@si-mcp-skills
 ```
+
+> [!CAUTION]
+> 把 System Informer 的 `amd64` 目录（包含 `simcp.exe` 的目录）加入 `PATH`。
 
 ## 独立安装 Skill
 
